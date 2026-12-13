@@ -3,7 +3,7 @@ title: "The body says off, then on"
 date: 2013-10-07
 summary: "A page-load effect made of one LESS file, a loop and a single class switch."
 tags: ["project"]
-status: "draft"
+status: "published"
 period:
   from: 2013-09-27
   to: 2013-10-07

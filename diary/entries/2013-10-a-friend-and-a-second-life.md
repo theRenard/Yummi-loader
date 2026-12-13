@@ -3,7 +3,7 @@ title: "A new friend, and a second life"
 date: 2020-01-27
 summary: "A little jQuery plugin that waits for the animation to finish, then a revival of the demo page on GitLab."
 tags: ["project"]
-status: "draft"
+status: "published"
 period:
   from: 2013-10-07
   to: 2020-01-27
